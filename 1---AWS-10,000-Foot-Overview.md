@@ -4,7 +4,7 @@
 
 2. **An AZ** is one or more discrete data centers, each with redundant power, networking and connectivity, housed in separate facilities
 
-3. **Edge Locations** are endpoints for AWS which are used for cahching content. Typically this consists of 
+3. **Edge Locations** are endpoints for AWS which are used for caching content. Typically this consists of 
    * Cloudfront
    * Amazon's Content Delivery Network (CDN)
 
